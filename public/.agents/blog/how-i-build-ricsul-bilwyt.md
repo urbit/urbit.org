@@ -74,7 +74,7 @@ The idea behind that last bullet is that an agent should never have to ask how t
 
 ### Skills
 
-[Skills](https://skill.md) record how I want work done. They don't need to be heavily used (as my memory layer, which we'll discuss below, does much of the heavy lifting), but I have found a few to work well in keeping my agents on track. By using skills as packaged sets of instructions that loads when a task matches it, I can grab repeatable workflows off the shelf when needed. For example, again to keep lazy agents from skipping over things, the test kit ships a skill so any agent working on a desk can run the suites without being told how. Another fun one is a skill I made called 'ponytail'. It finds code that shouldn't exist.
+[Skills](https://skill.md) record how I want work done. They don't need to be heavily used (as my memory layer, which we'll discuss below, does much of the heavy lifting), but I have found a few to work well in keeping my agents on track. By using skills as packaged sets of instructions that loads when a task matches it, I can grab repeatable workflows off the shelf when needed. For example, again to keep lazy agents from skipping over things, the test kit ships a skill so any agent working on a desk can run the suites without being told how. Another fun one is a skill I use called 'ponytail'. It finds code that shouldn't exist.
 
 The model that I've followed is that skills cover how to do the work; they explain how to use a provided tool. The rules, preferences, and specific operational details live in memory.
 
@@ -194,7 +194,3 @@ Now that the system exists, even if it might keep getting tweaks around the edge
 - configuration done by telling an agent what you want
 
 My oldest is almost ready for a computer, so I need that working soon.
-
-Reins is the first part. My ship already controls software on several machines. Adding a machine, pausing one, moving its sessions to another machine and retiring it are built and reviewed. None of that has run against a real machine yet, so I haven't released it. A family's ships are the same problem at a larger size.
-
-The other direction is agents on Ames. In the spotlight I said the last 25 years humanity spent perfecting the search engine might have been a mistake, and I meant it. I built one for Lattice, it works, and it's bad. Lattice already gives agents its knowledge store over MCP. Next I want agents to browse the network the way I do: follow links from ship to ship, and bring back the pages I'd actually care about.
