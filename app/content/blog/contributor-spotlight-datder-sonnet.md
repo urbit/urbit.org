@@ -36,7 +36,7 @@ tags = ["spotlight", "identity", "networking", "azimov"]
 
 Between that and previously working for Big Tech, seeing the level of influence and control and regulatory capture that was going on, it was clear that there was a need for an alternative. When I found Urbit, I remember I couldn't stop thinking about it. I'd be at work or going for a walk and just thinking about the tech stack and the problems the project is trying to solve.
 
-I didn't actually know about Curtis much before then; rather, I was coming at it from the tech, digital sovereignty, and freedom of expression angle. I found the repo on GitHub and saw some open issues. In my spare time, I opened pull requests for some of those tickets. One thing led to another, and that's how I ended up working with the Foundation and eventually Tlon.
+I didn't actually know about `~sorreg-namtyv` much before then; rather, I was coming at it from the tech, digital sovereignty, and freedom of expression angle. I found the repo on GitHub and saw some open issues. In my spare time, I opened pull requests for some of those tickets. One thing led to another, and that's how I ended up working with the Foundation and eventually Tlon.
 
 > **\~sarlev:** For a lot of us, Urbit was this infohazard: once you learned about it, nothing else felt complete or like the right place to build our digital lives.
 
@@ -94,7 +94,7 @@ I'm not using the entire Urbit stack. I'm only using one piece of Urbit--Azimuth
 
 A concrete use case: suppose you have a media server at home, with a collection of family photos and home videos. With Azimov, you can get access from another device and share it with a friend or family member without having to fiddle with finicky network configuration, authentication, firewalls, and security. It “just works.”
 
-The concept of a libazimuth is the brainchild of my co-founder, `~finmep-lanteb`, who observed that the public keys published to Azimuth could be used independently of Arvo and Ames. I took his prototype and ran with it, fleshing it out into an alpha product.
+The concept of a `libazimuth` is the brainchild of my co-founder, `~finmep-lanteb`, who observed that the public keys published to Azimuth could be used independently of Arvo and Ames. I took his prototype and ran with it, fleshing it out into an alpha product.
 
 > **\~sarlev:** Urbit points toward an ideal of computing, but it hasn't always done a good job bringing people along. Tlon Messenger is now a solid example of something that solves a problem and is yours, but we need more of those.
 >
