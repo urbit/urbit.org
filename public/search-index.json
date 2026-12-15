@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-28T02:47:06.424Z",
-  "total": 208,
+  "generatedAt": "2026-12-15T00:39:22.102Z",
+  "total": 209,
   "entries": [
     {
       "id": "blurbs/add-and-remove-applications.md",
@@ -2171,6 +2171,42 @@
       "section": "blog",
       "sectionLabel": "Blog",
       "searchText": "contributor spotlight: ~bonbud-macryg & ~niblyx-malnus a conversation with groundwire developers ~bonbud-macryg and ~niblyx-malnus on urbit, ai, and building beautiful computers ai design architecture ~sarlev-sarsen /blog/contributor-spotlight-niblyx-malnus-and-bonbud-macryg blog 2026-1-20 groundwire developers ~bonbud-macryg and ~niblyx-malnus explore urbit for ai, building llm tools like clurd and mcp servers, and urbit as a trustworthy personal computing platform. https://s3.us-east-1.amazonaws.com/urbit.orgcontent/blog/blog+qa+~niblyx-malnus+and+~bonbud-macryg/blog_qa+~niblyx-malnus+and+~bonbud-macryg_social.png https://s3.us-east-1.amazonaws.com/urbit.orgcontent/blog/blog+qa+~niblyx-malnus+and+~bonbud-macryg/blog_qa+~niblyx-malnus+and+~bonbud-macryg_social16_9.png ai design architecture contributor spotlight groundwire bonbud macryg niblyx malnus urbit ai llm tools christopher alexander mcp server urbit master architecture design hoon"
+    },
+    {
+      "id": "blog/contributor-spotlight-datder-sonnet.md",
+      "title": "Contributor Spotlight: ~datder-sonnet",
+      "description": "A conversation with ~datder-sonnet about permanent identity, digital sovereignty, Azimov, and connecting personal computers.",
+      "tags": [
+        "spotlight",
+        "identity",
+        "networking",
+        "azimov"
+      ],
+      "searchTerms": [
+        "contributor spotlight",
+        "~datder-sonnet",
+        "Azimov",
+        "Azimuth",
+        "decentralized Tailscale",
+        "private peer networks",
+        "digital sovereignty",
+        "permanent identity",
+        "personal server",
+        "meshes",
+        "Nockchain",
+        "Digital Bill of Rights",
+        "Balaji",
+        "local inference"
+      ],
+      "authors": [
+        "~sarlev-sarsen"
+      ],
+      "publishedTimestamp": 1797292800000,
+      "source": "blog",
+      "path": "/blog/contributor-spotlight-datder-sonnet",
+      "section": "blog",
+      "sectionLabel": "Blog",
+      "searchText": "contributor spotlight: ~datder-sonnet a conversation with ~datder-sonnet about permanent identity, digital sovereignty, azimov, and connecting personal computers. spotlight identity networking azimov contributor spotlight ~datder-sonnet azimov azimuth decentralized tailscale private peer networks digital sovereignty permanent identity personal server meshes nockchain digital bill of rights balaji local inference ~sarlev-sarsen /blog/contributor-spotlight-datder-sonnet blog 2026-12-15 ~datder-sonnet discusses digital sovereignty and azimov, an alpha peer-to-peer networking project built on azimuth, including meshes, galaxy peering, and plans for clients and permissions. contributor spotlight ~datder-sonnet azimov azimuth decentralized tailscale private peer networks digital sovereignty permanent identity personal server meshes nockchain digital bill of rights balaji local inference /images/urbit-dither-placeholder.png spotlight identity networking azimov"
     },
     {
       "id": "blog/contributor-spotlight-disden-talhes.md",
