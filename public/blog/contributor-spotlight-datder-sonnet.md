@@ -5,7 +5,7 @@ A conversation with ~datder-sonnet about permanent identity, digital sovereignty
 - Date: 2026-12-15
 - Author: ~sarlev-sarsen
 
-![Urbit placeholder artwork for the ~datder-sonnet contributor spotlight](/images/urbit-dither-placeholder.png)
+![~datder-sonnet Contributor Spotlight Art](https://s3.us-east-1.amazonaws.com/urbit.orgcontent/Blog/Blog+QA+datder-sonnet/Blog_QA+datder-sonnet_Hero.jpg)
 
 > **\~sarlev:** What first drew you into the idea that we needed to throw away and rewrite the entire networked computing stack?
 

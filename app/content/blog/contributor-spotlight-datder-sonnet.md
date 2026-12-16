@@ -22,13 +22,14 @@ search_terms = [
 
 [extra]
 ship = "~sarlev-sarsen"
-# Replace the social, card, and body artwork before publication.
-image = "/images/urbit-dither-placeholder.png"
-imageCard = "/images/urbit-dither-placeholder.png"
+image = "https://s3.us-east-1.amazonaws.com/urbit.orgcontent/Blog/Blog+QA+datder-sonnet/Blog_QA+datder-sonnet_Social.jpg"
+imageCard = "https://s3.us-east-1.amazonaws.com/urbit.orgcontent/Blog/Blog+QA+datder-sonnet/Blog_QA+datder-sonnet_Social16_9.jpg"
+imageIndex = "https://s3.us-east-1.amazonaws.com/urbit.orgcontent/Blog/Blog+QA+datder-sonnet/Blog_QA+datder-sonnet_Banner.jpg"
+imageEmail = "https://s3.us-east-1.amazonaws.com/urbit.orgcontent/Blog/Blog+QA+datder-sonnet/Blog_QA+datder-sonnet_Hero.jpg"
 tags = ["spotlight", "identity", "networking", "azimov"]
 +++
 
-![Urbit placeholder artwork for the ~datder-sonnet contributor spotlight](/images/urbit-dither-placeholder.png)
+![~datder-sonnet Contributor Spotlight Art](https://s3.us-east-1.amazonaws.com/urbit.orgcontent/Blog/Blog+QA+datder-sonnet/Blog_QA+datder-sonnet_Hero.jpg)
 
 > **\~sarlev:** What first drew you into the idea that we needed to throw away and rewrite the entire networked computing stack?
 
