@@ -290,7 +290,7 @@ body {
         }
 
         pre {
-            @apply bg-gray-50 !text-base overflow-x-auto md:max-w-[450px] lg:max-w-[540px];
+            @apply bg-gray-50 !text-base overflow-x-auto;
         }
 
         /* Adjacent sibling selectors for proper spacing */
@@ -396,13 +396,13 @@ body {
     }
 
     .code-block {
-        @apply relative min-w-0 mb-8 pr-12 rounded-5px bg-gray-50 md:max-w-[450px] lg:max-w-[540px];
+        @apply relative min-w-0 w-full mb-8;
     }
 
     .code-block pre {
         margin: 0;
         max-width: 100%;
-        padding: 1rem;
+        padding: 1rem 4rem 1rem 1rem;
         overflow-x: auto;
     }
 
