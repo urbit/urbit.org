@@ -5,6 +5,7 @@ import { getMarkdownContent } from "./lib/queries";
 import { LayoutSlotsProvider } from "./lib/layoutSlots";
 import { LayoutFrame } from "./components/LayoutFrame";
 import { AnchorScrollManager } from "./components/ScrollManager";
+import { CodeBlockCopy } from "./components/CodeBlockCopy";
 
 export async function generateMetadata({ params }, parent) {
   const config = await getMarkdownContent("config.md");
@@ -129,6 +130,7 @@ export default async function RootLayout({ children }) {
         />
       </head>
       <body className="min-h-[100svh] w-full relative" id="observer-root">
+        <CodeBlockCopy />
         <LayoutSlotsProvider>
           <Suspense fallback={null}>
             <AnchorScrollManager />

@@ -8,9 +8,11 @@ import { IconCard } from "./components/IconCard";
 import { LineBreak } from "./components/LineBreak";
 import { MarkdocIframe, MarkdocLink, UnescapedHtml } from "./components/MarkdocComponents";
 import { Heading } from "./components/Heading";
+import { codeBlockFence } from "./lib/codeBlock";
 
 const markdocConfig = {
   nodes: {
+    fence: codeBlockFence,
     paragraph: {
       render: "p",
     },
@@ -102,6 +104,7 @@ const markdocConfig = {
 
 const markdocHtmlConfig = {
   nodes: {
+    fence: codeBlockFence,
     paragraph: { render: "p" },
     link: {
       render: "a",

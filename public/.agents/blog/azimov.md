@@ -1,5 +1,5 @@
 ---
-title: "Azimov"
+title: "Azimov: hijacking earth networking for Azimuth"
 source_kind: "blog"
 canonical_url: "/blog/azimov"
 human_md_url: "/blog/azimov.md"
@@ -14,9 +14,9 @@ related_pages:
 
 Human-oriented content: /blog/azimov.md
 
-# Azimov
+# Azimov: hijacking earth networking for Azimuth
 
-Private peer-to-peer networking with Azimuth identities and WireGuard, by ~datder-sonnet.
+Private peer-to-peer networking for Unix with Azimuth identities and WireGuard, from the urbiters at True North Digital
 
 - Date: 2026-12-22
 - Author: ~datder-sonnet
@@ -37,9 +37,58 @@ That lands right in the sweet spot between personal and enterprise VPNs. Tailsca
 
 ## The layman's guide
 
-1. Install Azimov on your laptop and servers (using the agent prompt below, or via Homebrew/Docker).
-2. Log in with your Azimuth `~name`—your public keys already live on Azimuth, so no new account or password.
-3. Add a friend's `~name`. Once they accept, your machines connect over an encrypted WireGuard tunnel (directly, or relayed through a galaxy behind strict NAT) so you can just `azi ssh ~friend` or copy files with no port forwarding.
+1. **Install Azimov.** The [installation guide](https://azimov.network/docs/install/) supports Apple Silicon Macs and Linux on x86_64 or arm64. On Linux, install Homebrew first; the package targets glibc distributions such as Debian, Ubuntu, and Fedora. With Homebrew available, run:
+
+   ```sh
+   brew tap tnd/azimov https://tap.tnd.gg
+   brew install azimov
+   ```
+
+   Prefer a container? Follow the separate [Docker guide](https://azimov.network/docs/docker/) for its image, environment file, and Compose configuration.
+
+2. **Register the background service.** Run this once from your normal user account:
+
+   ```sh
+   sudo azimuthd install-system-daemon
+   ```
+
+   The administrator privilege lets the daemon open the network interface. This installs a startup job with launchd on macOS or systemd on Linux. If the installed daemon is stopped, start it with:
+
+   ```sh
+   azi start
+   ```
+
+3. **Log in with your Azimuth identity.** Run:
+
+   ```sh
+   azi login
+   ```
+
+   This uses Frame by default. For a browser wallet such as MetaMask or Rabby, use `azi login --browser` instead. The [Login guide](https://azimov.network/docs/login/) also covers master tickets and keys from a running ship. Read any networking-key reset prompt before proceeding. Login configures and starts your node; you don't need to run a full Urbit ship.
+
+4. **Join a friend's mesh and connect.** Both of you install and log in. To reach a friend's machine, have them invite your identity from their machine:
+
+   ```sh
+   azi mesh add ~you
+   ```
+
+   Then, on your machine, accept their invitation and test the connection:
+
+   ```sh
+   azi mesh accept ~friend
+   azi ping ~friend
+   azi ssh ~friend
+   ```
+
+   Replace `~you` with your own Azimuth identity and `~friend` with theirs. An invitation stays pending until accepted; inbound access starts closed. To let them reach your machine too, repeat the invitation and acceptance in the other direction. The [Mesh guide](https://azimov.network/docs/mesh/) explains who runs each command and how to revoke access.
+
+**If you get stuck after installing:**
+
+- **Can't log in or start the node?** Start with [Login](https://azimov.network/docs/login/) for identity setup and [Usage](https://azimov.network/docs/usage/) for the difference between starting the daemon and connecting a configured node.
+- **An invitation is pending or access is denied?** Check [Mesh](https://azimov.network/docs/mesh/) for the add/accept sequence and allowlist behavior.
+- **A peer won't respond?** [Ping](https://azimov.network/docs/ping/) explains the connection checks and when ordinary hostnames work.
+- **Need a shell or file transfer?** [SSH](https://azimov.network/docs/ssh/) covers ports, hostnames, and SSH configuration; [SCP](https://azimov.network/docs/scp/) shows how to copy files to an accepted peer.
+- **Have broader questions?** See the [FAQ](https://azimov.network/docs/faq/) or ask in the [True North Digital community](web+urbitgraph://group/~sidhes-nilmes/true-north-digital-community).
 
 ---
 
@@ -67,14 +116,14 @@ That lands right in the sweet spot between personal and enterprise VPNs. Tailsca
 ```text
 Help me set up and test an Azimov node (https://azimov.network) so I can connect to friends over an Azimuth-based WireGuard mesh.
 
-1. Fetch https://azimov.network to confirm the current install and CLI instructions.
+1. Fetch https://azimov.network/docs/install/ to confirm the current install instructions, then read https://azimov.network/docs/login/ and https://azimov.network/docs/mesh/ for onboarding.
 2. On macOS or Linux, install it via Homebrew:
    brew tap tnd/azimov https://tap.tnd.gg
    brew install azimov
    sudo azimuthd install-system-daemon
    (Ask me before running sudo.)
 3. Walk me through `azi login` — stop and let me handle the wallet/key step myself.
-4. Once `azi status` shows the node is up, explain how to run `azi mesh add ~friend`, accept a peer with `azi mesh accept ~friend`, and test with `azi ping ~friend` and `azi ssh ~friend`.
+4. To reach a friend's machine, have them invite my identity with `azi mesh add ~my-name`. Help me accept their invitation with `azi mesh accept ~friend`, then test with `azi ping ~friend` and `azi ssh ~friend`. Explain the reverse invitation if they also need access to my machine.
 5. Keep notes on anything weird, broken, or confusing in the setup flow so I can report it to the maintainers.
 ```
 
@@ -89,5 +138,5 @@ Better yet: build something fun on top of it and show it off. Stand up a holiday
 ## Resources
 
 - Urbit group: [`~sidhes-nilmes/true-north-digital-community`](web+urbitgraph://group/~sidhes-nilmes/true-north-digital-community)
-- Docs and install guide: [azimov.network](https://azimov.network)
+- [Installation guide](https://azimov.network/docs/install/) and [full documentation](https://azimov.network/docs/)
 - Background / interview: [Contributor Spotlight: ~datder-sonnet](https://urbit.org/blog/contributor-spotlight-datder-sonnet)

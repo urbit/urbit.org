@@ -395,6 +395,52 @@ body {
         }
     }
 
+    .code-block {
+        @apply relative min-w-0 mb-8 pr-12 rounded-5px bg-gray-50 md:max-w-[450px] lg:max-w-[540px];
+    }
+
+    .code-block pre {
+        margin: 0;
+        max-width: 100%;
+        padding: 1rem;
+        overflow-x: auto;
+    }
+
+    .code-block pre code {
+        display: block;
+        margin: 0;
+        padding: 0;
+        background: transparent;
+        font: inherit;
+        letter-spacing: inherit;
+    }
+
+    .code-block-copy {
+        @apply absolute top-2 right-2 inline-flex h-9 w-9 items-center justify-center rounded-[4px] border border-contrast-2 bg-code-background text-contrast-2 hover:text-primary hover:border-primary;
+    }
+
+    .code-block-copy:focus-visible {
+        outline: 2px solid currentColor;
+        outline-offset: 2px;
+    }
+
+    .code-block-copy svg {
+        stroke-width: 1.8;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+    }
+
+    .code-block-copy .copied-icon,
+    .code-block-copy .copy-error-icon,
+    .code-block-copy[data-copy-state] .copy-icon {
+        display: none;
+    }
+
+    .code-block-copy[data-copy-state="copied"] .copied-icon,
+    .code-block-copy[data-copy-state="error"] .copy-error-icon {
+        display: block;
+    }
+
     .grant-section {
         h1 {
             @apply !text-3xlarge font-[600] mt-8 mb-12;

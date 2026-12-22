@@ -25,7 +25,7 @@ Human-oriented content: /blog.md
 
 Agent companions for urbit.org blog posts. When a source file includes ---agent---, the companion contains only the dedicated agent appendix plus a pointer back to the human mirror.
 
-- [Azimov](/.agents/blog/azimov.md) — Private peer-to-peer networking with Azimuth identities and WireGuard, by ~datder-sonnet.
+- [Azimov: hijacking earth networking for Azimuth](/.agents/blog/azimov.md) — Private peer-to-peer networking for Unix with Azimuth identities and WireGuard, from the urbiters at True North Digital
 - [Contributor Spotlight: ~datder-sonnet](/.agents/blog/contributor-spotlight-datder-sonnet.md) — A conversation with ~datder-sonnet about permanent identity, digital sovereignty, Azimov, and connecting personal computers.
 - [This Month in Urbit: November 2026](/.agents/blog/this-month-in-urbit-november-2026.md) — November brings Omabit, anonymous Lattice browsing, network visibility tools, new apps, Nockchain's Open Proof Machine, and Tlon Buckets.
 - [How I build, with ~ricsul-bilwyt](/.agents/blog/how-i-build-ricsul-bilwyt.md) — The reins I use to manage fakeships, an agent memory system, and a feedback loop I can run from my phone

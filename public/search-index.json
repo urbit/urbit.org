@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T19:26:28.484Z",
+  "generatedAt": "2026-12-22T19:42:48.422Z",
   "total": 210,
   "entries": [
     {
@@ -1839,8 +1839,8 @@
     },
     {
       "id": "blog/azimov.md",
-      "title": "Azimov",
-      "description": "Private peer-to-peer networking with Azimuth identities and WireGuard, by ~datder-sonnet.",
+      "title": "Azimov: hijacking earth networking for Azimuth",
+      "description": "Private peer-to-peer networking for Unix with Azimuth identities and WireGuard, from the urbiters at True North Digital",
       "tags": [
         "identity",
         "networking",
@@ -1867,7 +1867,7 @@
       "path": "/blog/azimov",
       "section": "blog",
       "sectionLabel": "Blog",
-      "searchText": "azimov private peer-to-peer networking with azimuth identities and wireguard, by ~datder-sonnet. identity networking azimov self-hosting azimov azimuth wireguard ~datder-sonnet private networking peer-to-peer vpn meshes tailscale galaxy relays self-hosting ~datder-sonnet /blog/azimov blog 2026-12-22 azimov pairs permanent azimuth identities with wireguard for private peer-to-peer networks. ~datder-sonnet introduces the alpha, its multi-mesh support, current limitations, and plans for clients, permissions, and galaxy relays. azimuth wireguard private networking peer-to-peer vpn meshes tailscale galaxy relays self-hosting /images/urbit-dither-placeholder.png identity networking azimov"
+      "searchText": "azimov: hijacking earth networking for azimuth private peer-to-peer networking for unix with azimuth identities and wireguard, from the urbiters at true north digital identity networking azimov self-hosting azimov azimuth wireguard ~datder-sonnet private networking peer-to-peer vpn meshes tailscale galaxy relays self-hosting ~datder-sonnet /blog/azimov blog 2026-12-22 azimov pairs permanent azimuth identities with wireguard for private peer-to-peer networks. ~datder-sonnet introduces the alpha, its multi-mesh support, current limitations, and plans for clients, permissions, and galaxy relays. azimov azimuth wireguard private networking peer-to-peer vpn meshes tailscale galaxy relays self-hosting /images/urbit-dither-placeholder.png identity networking azimov"
     },
     {
       "id": "blog/azimuth-as-multipass.md",

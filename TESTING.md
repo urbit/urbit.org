@@ -8,10 +8,21 @@ npm run lint
 npm run test:article-lists
 npm run test:agent-snapshot
 npm run test:umami-guard
+npm run test:clipboard
 git diff --check
 ```
 
 The build refreshes the generated Markdown mirrors and indexes before exporting the site. Review generated diffs alongside source changes.
+
+## Code-block copying
+
+`test:clipboard` checks exact text copying, denied or unavailable clipboard access,
+legacy fallback success/failure with cleanup and focus restoration, and code-block
+markup in both React articles and HTML blurbs.
+For code-block changes, check the production article at desktop and mobile widths:
+copy a short command and a multiline block, activate the icon with Enter and Space,
+verify copied/error feedback, and confirm horizontal scrolling keeps the button
+accessible. Inline code should remain unchanged.
 
 ## Article list regression guard
 
