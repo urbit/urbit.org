@@ -21,7 +21,7 @@ Private peer-to-peer networking for Unix with Azimuth identities and WireGuard, 
 - Date: 2026-12-22
 - Author: ~datder-sonnet
 
-![Placeholder artwork for Azimov](/images/urbit-dither-placeholder.png)
+![Azimov article artwork](https://s3.us-east-1.amazonaws.com/urbit.orgcontent/Blog/Blog+Azimov/Blog_Azimov_Hero.jpg)
 
 ## What is Azimov?
 

@@ -18,14 +18,14 @@ search_terms = [
 
 [extra]
 ship = "~datder-sonnet"
-image = "/images/urbit-dither-placeholder.png"
-imageCard = "/images/urbit-dither-placeholder.png"
-imageIndex = "/images/urbit-dither-placeholder.png"
-imageEmail = "/images/urbit-dither-placeholder.png"
+image = "https://s3.us-east-1.amazonaws.com/urbit.orgcontent/Blog/Blog+Azimov/Blog_Azimov_Social.jpg"
+imageCard = "https://s3.us-east-1.amazonaws.com/urbit.orgcontent/Blog/Blog+Azimov/Blog_Azimov_Social16_9.jpg"
+imageIndex = "https://s3.us-east-1.amazonaws.com/urbit.orgcontent/Blog/Blog+Azimov/Blog_Azimov_Banner.jpg"
+imageEmail = "https://s3.us-east-1.amazonaws.com/urbit.orgcontent/Blog/Blog+Azimov/Blog_Azimov_Mail.jpg"
 tags = ["identity", "networking", "azimov", "self-hosting"]
 +++
 
-![Placeholder artwork for Azimov](/images/urbit-dither-placeholder.png)
+![Azimov article artwork](https://s3.us-east-1.amazonaws.com/urbit.orgcontent/Blog/Blog+Azimov/Blog_Azimov_Hero.jpg)
 
 ## What is Azimov?
 
