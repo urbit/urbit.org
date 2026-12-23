@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T02:19:26.423Z",
-  "total": 209,
+  "generatedAt": "2026-12-23T00:39:38.379Z",
+  "total": 210,
   "entries": [
     {
       "id": "blurbs/add-and-remove-applications.md",
@@ -1836,6 +1836,38 @@
       "section": "blog",
       "sectionLabel": "Blog",
       "searchText": "august grants program review the completion of the first cohort of hoon school live and the following app school live program minted dozens of capable new hoon developers. these developers are completing applications, closing out bounties, and putting together proposals at a rapid pace, with more to come as assembly 2022 draws near. grants program hoon school app school grant review bounties apprenticeships urbit foundation grants completed grants proposals assembly 2022 ~sarlev-sarsen /blog/august-2022-grants-program blog 2022-08-30 article examining grants distribution. grants program hoon school app school grant review bounties apprenticeships urbit foundation grants completed grants proposals assembly 2022 https://storage.googleapis.com/media.urbit.org/blog/b52.jpg"
+    },
+    {
+      "id": "blog/azimov.md",
+      "title": "Azimov: hijacking earth networking for Azimuth",
+      "description": "Private peer-to-peer networking for Unix with Azimuth identities and WireGuard, from the urbiters at True North Digital",
+      "tags": [
+        "identity",
+        "networking",
+        "azimov",
+        "self-hosting"
+      ],
+      "searchTerms": [
+        "Azimov",
+        "Azimuth",
+        "WireGuard",
+        "~datder-sonnet",
+        "private networking",
+        "peer-to-peer VPN",
+        "meshes",
+        "Tailscale",
+        "galaxy relays",
+        "self-hosting"
+      ],
+      "authors": [
+        "~datder-sonnet"
+      ],
+      "publishedTimestamp": 1797897600000,
+      "source": "blog",
+      "path": "/blog/azimov",
+      "section": "blog",
+      "sectionLabel": "Blog",
+      "searchText": "azimov: hijacking earth networking for azimuth private peer-to-peer networking for unix with azimuth identities and wireguard, from the urbiters at true north digital identity networking azimov self-hosting azimov azimuth wireguard ~datder-sonnet private networking peer-to-peer vpn meshes tailscale galaxy relays self-hosting ~datder-sonnet /blog/azimov blog 2026-12-22 azimov pairs permanent azimuth identities with wireguard for private peer-to-peer networks. ~datder-sonnet introduces the alpha, its multi-mesh support, current limitations, and plans for clients, permissions, and galaxy relays. azimov azimuth wireguard private networking peer-to-peer vpn meshes tailscale galaxy relays self-hosting https://s3.us-east-1.amazonaws.com/urbit.orgcontent/blog/blog+azimov/blog_azimov_social.jpg https://s3.us-east-1.amazonaws.com/urbit.orgcontent/blog/blog+azimov/blog_azimov_social16_9.jpg https://s3.us-east-1.amazonaws.com/urbit.orgcontent/blog/blog+azimov/blog_azimov_banner.jpg https://s3.us-east-1.amazonaws.com/urbit.orgcontent/blog/blog+azimov/blog_azimov_mail.jpg identity networking azimov"
     },
     {
       "id": "blog/azimuth-as-multipass.md",
