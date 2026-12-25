@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T03:25:57.728Z",
+  "generatedAt": "2026-12-25T03:57:10.474Z",
   "total": 374,
   "entries": [
     {
@@ -3553,7 +3553,7 @@
       "type": "blog",
       "source_kind": "blog",
       "title": "This Month in Urbit: December 2026",
-      "summary": "December 2026's Urbit roundup covers ship-inspector, the glioblastoma terminal, jurbnl, u2do, ur2do, Urputer, the Realm revival, and six apps from ~nosfyl, with runtime and app installation commands.",
+      "summary": "December 2026's Urbit roundup covers ship-inspector, the glioblastoma terminal, jurbnl, u2do, ur2do, Urputer, the Realm revival, and seven apps from ~nosfyl, with runtime and app installation commands.",
       "description": "Ship-inspector, new apps, computers in computers, and the Miladys getting after it.",
       "tags": [
         "this-month-in-urbit",

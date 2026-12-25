@@ -92,7 +92,7 @@ Also in the wings with an ambitious project is `~tansyr-tilbus`, the creator of 
 
 Adjacent to—or perhaps embedded in—the founder-led distro is the network of the community that uses it. The Miladys have long understood the presence and impact of network participation. Whether you call it 'Network Spirituality', a cult, or wrap it in a c-corp, the point is the same: a community building things for themselves and their friends. Whether it's shaping culture, amassing capital, or producing software... The act of creation itself coming together with some sort of shared vision can drive amazing impact.
 
-In this case, Urbit's Milady cohort continues to get after it. `~raddem-tidwyt` has [put out six apps on `~nosfyl` at this point](https://x.com/nosfyl/status/2135744077849354735?M5=te3aFXRNCTi728dDZVc):
+In this case, Urbit's Milady cohort continues to get after it. `~raddem-tidwyt` has [put out apps on `~nosfyl`](https://x.com/nosfyl/status/2135744077849354735?M5=te3aFXRNCTi728dDZVc)—seven at this point. Want to see what he's been up to before filling your ship with more apps? [Head over to his site](https://nosfyl.tylerirl.com) and open Folio for a look around. Or just get installing:
 
 ```hoon
 |install ~nosfyl %vantage
@@ -101,6 +101,7 @@ In this case, Urbit's Milady cohort continues to get after it. `~raddem-tidwyt` 
 |install ~nosfyl %drift
 |install ~nosfyl %chibi
 |install ~nosfyl %iron
+|install ~nosfyl %entropy
 ```
 
 And the above-mentioned work from `~firmer-rovmyl` on "Urputer"? He goes by [@davetist](https://x.com/davetist) on X.com, where he rocks a 'Radbro' PFP and a `$CULT` ticker in his bio.
