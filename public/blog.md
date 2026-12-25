@@ -5,6 +5,7 @@ Latest updates, developer spotlights, and technical deep dives from the Urbit co
 
 ## 2026
 
+- [This Month in Urbit: December 2026](/blog/this-month-in-urbit-december-2026.md) — Ship-inspector, new apps, computers in computers, and the Miladys getting after it.
 - [Azimov: hijacking earth networking for Azimuth](/blog/azimov.md) — Private peer-to-peer networking for Unix with Azimuth identities and WireGuard, from the urbiters at True North Digital
 - [Contributor Spotlight: ~datder-sonnet](/blog/contributor-spotlight-datder-sonnet.md) — A conversation with ~datder-sonnet about permanent identity, digital sovereignty, Azimov, and connecting personal computers.
 - [This Month in Urbit: November 2026](/blog/this-month-in-urbit-november-2026.md) — November brings Omabit, anonymous Lattice browsing, network visibility tools, new apps, Nockchain's Open Proof Machine, and Tlon Buckets.
