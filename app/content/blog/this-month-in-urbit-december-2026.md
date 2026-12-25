@@ -68,7 +68,7 @@ Still want to use `+dbug` from the terminal? `~sovbus-sovbus` is at your service
 
 ![Placeholder artwork for Naming things remains hard](/images/urbit-dither-placeholder.png)
 
-Harder even than spinning up urbit apps for yourself, now. So to go along with the oddly named terminal app we have a bunch of `urb`-ish apps: `%jurbnl`, `u2do`, and `ur2do`. All art is derivative, right?
+Harder even than spinning up urbit apps for yourself, now. So to go along with the oddly named terminal app we have a bunch of `urb`-ish apps: `%jurbnl`, `%u2do`, and `%ur2do`. All art is derivative, right?
 
 From `~mogtus-sanlux`, we get [`%jurbnl`, a journal app](https://x.com/mogtus_sanlux/status/2132464277114261783) in the style of [jrnl.sh](https://jrnl.sh). The idea is simple: write *your* journal entries into *your* computer. And you can do it all from the dojo. Try it out in `%glioblastoma`; they make a nice pairing.
 
