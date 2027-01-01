@@ -160,7 +160,7 @@ Honestly, at this point we are just trying to wrap up this article since it is N
 |install ~ripdev-labpyl %libirl
 ```
 
-If all this wasn't enough for you, `~raddem-tidwyt` ["stuffed a qwen into a mac mini, bound it to a moon, and now it roads the glurff as radbud"](https://x.com/itsTylerIRL/status/2138439244993761757?9W=zOQWsgUCf-kiDy7w3es) (and all inside his bespoke `%vantage` interface). And he also built [`%gambit`](https://x.com/nosfyl/status/2138747997395538178), an app full of board games. Then `~somlus-savlev` built an app for [custom `%starscape` backgrounds](https://x.com/GlueWear/status/2138705169823211594?9W=jRp6BdQ8x9c1IXcXol8). No, we don't have a download link for you. Ask him about it, he's just a DM away.
+If all this wasn't enough for you, `~raddem-tidwyt` ["stuffed a qwen into a mac mini, bound it to a moon, and now it roams the glurff as radbud"](https://x.com/itsTylerIRL/status/2138439244993761757?9W=zOQWsgUCf-kiDy7w3es) (and all inside his bespoke `%vantage` interface). And he also built [`%gambit`](https://x.com/nosfyl/status/2138747997395538178), an app full of board games. Then `~somlus-savlev` built an app for [custom `%starscape` backgrounds](https://x.com/GlueWear/status/2138705169823211594?9W=jRp6BdQ8x9c1IXcXol8). No, we don't have a download link for you. Ask him about it, he's just a DM away.
 
 Aaaaanddd... `~minder-folden` [wired his Pebble Ring to take voice notes and save them into his urbit](https://x.com/thezavant/status/2138808996358218048?SJ=ekQ7rpg4NaTOE-SYxJQ). There. Done. This article is over now. Everything else counts as a 2027 app.
 
