@@ -84,7 +84,7 @@ We also have it on good authority that [he made himself a workout tracker](https
 
 ![An Urputer sign overlooks a winding cutaway with a computer nested inside.](https://s3.us-east-1.amazonaws.com/urbit.orgcontent/Blog/Blog_TMIU+December/TIMU+December_inside+computers.jpg)
 
-There are a growing number of 'founder-led' operating systems coming out of the agentic era. And even some wild [non-operating system computing approaches](https://x.com/0x0SojalSec/status/2132895156429054261). As agentic software creation continues to proliferate, we are seeing urbiters grab the bull by the horns and create the computing environments they've always wanted.
+There are a growing number of 'founder-led' operating systems coming out of the agentic era. And even some wild [non-operating system computing approaches](https://x.com/lemonDefi1/status/2133727682353328434?EC=2HIxc_8HLnjVvNrxr18). As agentic software creation continues to proliferate, we are seeing urbiters grab the bull by the horns and create the computing environments they've always wanted.
 
 ["Urputer" (*name in progress...*)](https://x.com/davetist/status/2132533343270948925) is underway from `~firmer-rovmyl`. From what we can tell, it's an urbit running in the browser. We've heard other rumors about Arvo runtime environments like this, but can neither confirm nor deny any details about their existence...
 
