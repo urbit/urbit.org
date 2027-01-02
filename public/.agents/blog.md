@@ -7,6 +7,7 @@ agent_mode: "fallback"
 dependencies: []
 related_pages:
   - "/blog.md"
+  - "/blog/this-month-in-urbit-december-2026.md"
   - "/blog/azimov.md"
   - "/blog/contributor-spotlight-datder-sonnet.md"
   - "/blog/this-month-in-urbit-november-2026.md"
@@ -16,7 +17,6 @@ related_pages:
   - "/blog/glurff-because-it-would-be-funny.md"
   - "/blog/contributor-spotlight-disden-talhes.md"
   - "/blog/reactive-ui-in-hawk.md"
-  - "/blog/this-month-in-urbit-september-2026.md"
 ---
 
 Human-oriented content: /blog.md
@@ -25,6 +25,7 @@ Human-oriented content: /blog.md
 
 Agent companions for urbit.org blog posts. When a source file includes ---agent---, the companion contains only the dedicated agent appendix plus a pointer back to the human mirror.
 
+- [This Month in Urbit: December 2026](/.agents/blog/this-month-in-urbit-december-2026.md) — Ship-inspector, new apps, computers in computers, and the Miladys getting after it.
 - [Azimov: hijacking earth networking for Azimuth](/.agents/blog/azimov.md) — Private peer-to-peer networking for Unix with Azimuth identities and WireGuard, from the urbiters at True North Digital
 - [Contributor Spotlight: ~datder-sonnet](/.agents/blog/contributor-spotlight-datder-sonnet.md) — A conversation with ~datder-sonnet about permanent identity, digital sovereignty, Azimov, and connecting personal computers.
 - [This Month in Urbit: November 2026](/.agents/blog/this-month-in-urbit-november-2026.md) — November brings Omabit, anonymous Lattice browsing, network visibility tools, new apps, Nockchain's Open Proof Machine, and Tlon Buckets.

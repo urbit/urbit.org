@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T00:39:38.379Z",
-  "total": 210,
+  "generatedAt": "2027-01-02T01:05:32.587Z",
+  "total": 211,
   "entries": [
     {
       "id": "blurbs/add-and-remove-applications.md",
@@ -4777,6 +4777,44 @@
       "section": "blog",
       "sectionLabel": "Blog",
       "searchText": "this month in urbit: august 2026 august 2026 brings git, at protocol and matrix clients, noltbook, grubbery experiments, and a hawk-powered guitar course. this-month-in-urbit ecosystem applications protocols agents userspace this month in urbit august 2026 urbit %urgit git on urbit %atpro at protocol bluesky on urbit %matpro matrix on urbit %noltbook %grubbery subject knowledge analysis hawk 499 beyond beginner guitar ~sarlev-sarsen /blog/this-month-in-urbit-august-2026 blog 2026-08-28 this month in urbit for august 2026 covers %urgit, %atpro, %matpro, %noltbook, %grubbery, and two approaches to the beyond beginner guitar overhaul using hawk with obelisk or grubbery. this month in urbit august 2026 urbit %urgit git on urbit %atpro at protocol bluesky on urbit %matpro matrix on urbit %noltbook %grubbery subject knowledge analysis hawk 499 beyond beginner guitar https://s3.us-east-1.amazonaws.com/urbit.orgcontent/blog/blog_tmiu+august/blog_tmiu+august_social.jpg https://s3.us-east-1.amazonaws.com/urbit.orgcontent/blog/blog_tmiu+august/blog_tmiu+august_social16_9.jpg https://s3.us-east-1.amazonaws.com/urbit.orgcontent/blog/blog_tmiu+august/blog_tmiu+august_banner.jpg this-month-in-urbit ecosystem applications protocols agents userspace"
+    },
+    {
+      "id": "blog/this-month-in-urbit-december-2026.md",
+      "title": "This Month in Urbit: December 2026",
+      "description": "Ship-inspector, new apps, computers in computers, and the Miladys getting after it.",
+      "tags": [
+        "this-month-in-urbit",
+        "ecosystem",
+        "applications",
+        "self-hosting",
+        "agents",
+        "native-clients"
+      ],
+      "searchTerms": [
+        "this month in urbit",
+        "december 2026 pill",
+        "ship-inspector",
+        "%glioblastoma",
+        "%jurbnl",
+        "%u2do",
+        "urputer",
+        "sato",
+        "~nosfyl",
+        "%punchcard",
+        "%glurff",
+        "%starscape",
+        "%mimebit",
+        "%libirl"
+      ],
+      "authors": [
+        "~sarlev-sarsen"
+      ],
+      "publishedTimestamp": 1798761600000,
+      "source": "blog",
+      "path": "/blog/this-month-in-urbit-december-2026",
+      "section": "blog",
+      "sectionLabel": "Blog",
+      "searchText": "this month in urbit: december 2026 ship-inspector, new apps, computers in computers, and the miladys getting after it. this-month-in-urbit ecosystem applications self-hosting agents native-clients this month in urbit december 2026 pill ship-inspector %glioblastoma %jurbnl %u2do urputer sato ~nosfyl %punchcard %glurff %starscape %mimebit %libirl ~sarlev-sarsen /blog/this-month-in-urbit-december-2026 blog 2027-01-01 december 2026’s urbit roundup covers ship-inspector, sato, glurff, starscape, mimebit, and libirl. it includes commands to boot a moon with the december pill and install 19 apps. this month in urbit december 2026 pill ship-inspector %glioblastoma %jurbnl %u2do urputer sato ~nosfyl %punchcard %glurff %starscape %mimebit %libirl https://s3.us-east-1.amazonaws.com/urbit.orgcontent/blog/blog_tmiu+december/blog_tmiu+december_social.jpg https://s3.us-east-1.amazonaws.com/urbit.orgcontent/blog/blog_tmiu+december/blog_tmiu+december_social16_9.jpg https://s3.us-east-1.amazonaws.com/urbit.orgcontent/blog/blog_tmiu+december/blog_tmiu+december_banner.jpg this-month-in-urbit ecosystem applications self-hosting agents native-clients"
     },
     {
       "id": "blog/this-month-in-urbit-july-2026.md",
