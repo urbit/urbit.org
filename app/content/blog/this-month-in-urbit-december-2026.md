@@ -22,13 +22,13 @@ search_terms = [
 
 [extra]
 ship = "~sarlev-sarsen"
-image = "/images/urbit-dither-placeholder.png"
-imageCard = "/images/urbit-dither-placeholder.png"
-imageIndex = "/images/urbit-dither-placeholder.png"
+image = "https://s3.us-east-1.amazonaws.com/urbit.orgcontent/Blog/Blog_TMIU+December/Blog_TMIU+December_Social.jpg"
+imageCard = "https://s3.us-east-1.amazonaws.com/urbit.orgcontent/Blog/Blog_TMIU+December/Blog_TMIU+December_Social16_9.jpg"
+imageIndex = "https://s3.us-east-1.amazonaws.com/urbit.orgcontent/Blog/Blog_TMIU+December/Blog_TMIU+December_Banner.jpg"
 tags = ["this-month-in-urbit", "ecosystem", "applications", "self-hosting", "agents", "native-clients"]
 +++
 
-![Placeholder artwork for This Month in Urbit: December 2026](/images/urbit-dither-placeholder.png)
+![December’s Urbit apps as cargo ships, roadside signs and landmarks on a wooded coastline.](https://s3.us-east-1.amazonaws.com/urbit.orgcontent/Blog/Blog_TMIU+December/Blog_TMIU+December_Hero.jpg)
 
 Welcome to This Month in Urbit, where we share happenings from around the network and interesting experiments from the community. And of course, if you are reading this on release day, Happy New Year!
 
@@ -52,7 +52,7 @@ In need of a planet? There are many ways to get one, but just recently released 
 
 ## Further understanding your ship
 
-![Placeholder artwork for Further understanding your ship](/images/urbit-dither-placeholder.png)
+![A magnifying glass reveals three tiles labeled Finder UI, %glioblastoma and %dbug.](https://s3.us-east-1.amazonaws.com/urbit.orgcontent/Blog/Blog_TMIU+December/TIMU+December_inspect.jpg)
 
 So you have managed to self-host your ship, but want to understand a bit more about what is going on with it? You could look at `+dbug` in the dojo. Or the `%dbug` dashboard. But maybe those are a bit daunting. Thankfully, Tlon's `~bosser-hatber` (fka `~rilfun-lidlen`) just [released 'ship-inspector'](https://x.com/nerveharp/status/2130489012892643606?a=yID3ZK9K4sgdCjAPaKc&s=20), a native desktop app with a Finder-like graphical interface for exploring the state of your running urbit.
 
@@ -68,7 +68,7 @@ Still want to use `+dbug` from the terminal? `~sovbus-sovbus` is at your service
 
 ## Naming things remains hard
 
-![Placeholder artwork for Naming things remains hard](/images/urbit-dither-placeholder.png)
+![Roadside signs for Workout Tracker, u2do, ur2do and Pocket Mod.](https://s3.us-east-1.amazonaws.com/urbit.orgcontent/Blog/Blog_TMIU+December/TIMU+December_Naming.jpg)
 
 Harder even than spinning up urbit apps for yourself, now. So to go along with the oddly named terminal app we have a bunch of `urb`-ish apps: `%jurbnl`, `%u2do`, and `%ur2do`. All art is derivative, right?
 
@@ -91,7 +91,7 @@ We also have it on good authority that [he made himself a workout tracker](https
 
 ## Computers in Computers
 
-![Placeholder artwork for Computers in Computers](/images/urbit-dither-placeholder.png)
+![An Urputer sign overlooks a winding cutaway with a computer nested inside.](https://s3.us-east-1.amazonaws.com/urbit.orgcontent/Blog/Blog_TMIU+December/TIMU+December_inside+computers.jpg)
 
 There are a growing number of 'founder-led' operating systems coming out of the agentic era. And even some wild [non-operating system computing approaches](https://x.com/0x0SojalSec/status/2132895156429054261). As agentic software creation continues to proliferate, we are seeing urbiters grab the bull by the horns and create the computing environments they've always wanted.
 
@@ -103,7 +103,7 @@ And of course, not to be left behind on the desktop, those scouring the Tlon Git
 
 ## The Miladys are getting after it
 
-![Placeholder artwork for The Miladys are getting after it](/images/urbit-dither-placeholder.png)
+![A winding banner among the trees displays seven Urbit contributors’ sigils.](https://s3.us-east-1.amazonaws.com/urbit.orgcontent/Blog/Blog_TMIU+December/TIMU+December_Contributers.jpg)
 
 Adjacent to—or perhaps embedded in—the founder-led distro is the network of the community that uses it. The Milady cohort has long understood the presence and impact of network participation. Whether you call it 'Network Spirituality', a cult, or wrap it in a c-corp, the point is the same: a community building things for themselves and their friends. Whether it's shaping culture, amassing capital, or producing software... The act of creation itself coming together with some sort of shared vision can drive amazing impact.
 
@@ -160,6 +160,8 @@ If you are having trouble reaching `~nolset`, reach out to `~disden-talhes` as [
 - `~raddem-tidwyt` then went and built [compatibility for `%starscape` widgets into `%vantage`](https://x.com/itsTylerIRL/status/2138364651087745158?I9=JkeSUotXNZfByJpDz_4).
 
 ### They won't stop shipping.
+
+![Cargo ships carry containers labeled with December app names, including %punchcard, %starscape and %libirl.](https://s3.us-east-1.amazonaws.com/urbit.orgcontent/Blog/Blog_TMIU+December/TIMU+December_Shipping.jpg)
 
 Honestly, at this point we are just trying to wrap up this article since it is New Year's Eve, but people won't stop shipping.
 
